@@ -1,0 +1,110 @@
+{
+  "dataset": {
+    "cells": 14517,
+    "genes": 21025
+  },
+  "comparison": {
+    "recall": {
+      "tau_expr_ge_1": 0.365854,
+      "tau_expr_ge_2": 0.560976,
+      "baseline_rank_genes": 0.560976
+    },
+    "assignment_accuracy": {
+      "tau_expr_ge_1": 0.733333,
+      "tau_expr_ge_2": 0.652174,
+      "baseline_rank_genes": 0.652174
+    },
+    "auroc": {
+      "tau_expr_ge_1": 0.664928,
+      "tau_expr_ge_2": 0.664928,
+      "baseline_rank_genes": null
+    },
+    "precision": {
+      "tau_expr_ge_1": 0.035294,
+      "tau_expr_ge_2": 0.06117,
+      "baseline_rank_genes": 0.066092
+    },
+    "f1": {
+      "tau_expr_ge_1": 0.064378,
+      "tau_expr_ge_2": 0.110312,
+      "baseline_rank_genes": 0.118252
+    },
+    "n_markers": {
+      "tau_expr_ge_1": 41.0,
+      "tau_expr_ge_2": 41.0,
+      "baseline_rank_genes": 41.0
+    }
+  },
+  "significance": {
+    "per_group_markers": {
+      "significant": 425,
+      "n": 425
+    },
+    "high_tau_noise": {
+      "significant": 7,
+      "n": 60
+    }
+  },
+  "stability_jaccard": {
+    "downsample_50pct": 0.717,
+    "downsample_25pct": 0.613
+  },
+  "cross_tissue_markers_recovered": [
+    {
+      "tissue": "liver",
+      "gene": "Alb",
+      "tau": 0.92
+    },
+    {
+      "tissue": "liver",
+      "gene": "Apoa1",
+      "tau": 0.96
+    },
+    {
+      "tissue": "liver",
+      "gene": "Serpina1a",
+      "tau": 0.92
+    },
+    {
+      "tissue": "kidney",
+      "gene": "Umod",
+      "tau": 0.99
+    },
+    {
+      "tissue": "kidney",
+      "gene": "Slc12a1",
+      "tau": 0.99
+    },
+    {
+      "tissue": "kidney",
+      "gene": "Lrp2",
+      "tau": 0.99
+    },
+    {
+      "tissue": "pancreas",
+      "gene": "Cpa1",
+      "tau": 0.97
+    },
+    {
+      "tissue": "pancreas",
+      "gene": "Gcg",
+      "tau": 0.99
+    },
+    {
+      "tissue": "pancreas",
+      "gene": "Iapp",
+      "tau": 0.98
+    },
+    {
+      "tissue": "thymus",
+      "gene": "Cd3e",
+      "tau": 0.87
+    },
+    {
+      "tissue": "thymus",
+      "gene": "Cd8a",
+      "tau": 0.88
+    }
+  ],
+  "note": "extracted from the executed notebook.ipynb; re-run this script after re-executing the notebook"
+}
